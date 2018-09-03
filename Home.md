@@ -19,8 +19,7 @@ Making source code understandable opens it to:
   
 |Line| X++ |  XppML
 |--|--|--|
-|1 | public void modifiedField(FieldId _fieldId) | 
-&lt;source&gt;&lt;preamble&gt;&lt;kw&gt;**public**&lt;/kw&gt;&lt;kw&gt;**void**&lt;/kw&gt;&lt;def&gt;&lt;method&gt;**modifiedField**&lt;/method&gt;**(**&lt;el&gt;&lt;decl&gt;&lt;type domain="edt"&gt;**FieldId**&lt;/type&gt;&lt;var domain="edt" type="FieldId"&gt;**_fieldId**&lt;/var&gt;&lt;/decl&gt;&lt;/el&gt;**)**&lt;/def&gt;&lt;/preamble&gt;
+|1 | public void modifiedField(FieldId _fieldId) |&lt;source&gt;&lt;preamble&gt;&lt;kw&gt;**public**&lt;/kw&gt;&lt;kw&gt;**void**&lt;/kw&gt;&lt;def&gt;&lt;method&gt;**modifiedField**&lt;/method&gt;**(**&lt;el&gt;&lt;decl&gt;&lt;type domain="edt"&gt;**FieldId**&lt;/type&gt;&lt;var domain="edt" type="FieldId"&gt;**_fieldId**&lt;/var&gt;&lt;/decl&gt;&lt;/el&gt;**)**&lt;/def&gt;&lt;/preamble&gt;
 |2 | { |**{**&lt;bl&gt;
 |3 | super(_fieldId); | &lt;st&gt;&lt;call&gt;&lt;method name="modifiedField" table="Common"&gt;&lt;kw&gt;**super**&lt;/kw&gt;&lt;/method&gt;**(**&lt;el&gt;&lt;var domain="edt" type="FieldId"&gt;**_fieldId**&lt;/var&gt;&lt;/el&gt;**)**&lt;/call&gt;&lt;/st&gt;**;**
 |4 | } | &lt;/bl&gt;**}**&lt;/source&gt;
