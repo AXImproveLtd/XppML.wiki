@@ -36,7 +36,7 @@
 |||
 |`list` | **(**&lt;el&gt;`element`&lt;/el&gt;**, **&lt;el&gt;`element`&lt;/el&gt; ...**)** |Every element of list (i.e. between '**(**' and '**)**' is marked using **el** tag |  
 |||
-|function or method call `method`(`parameter`, `parameter`, ...) |&lt;call&gt;&lt;method domain="..." type="..."&gt;`method`&lt;/method&gt;(&lt;el&gt;`parameter`&lt;/el&gt;, &lt;el&gt;`parameter`&lt;/el&gt;,...) <br><br>**_Example:_**<br>&lt;call&gt;&lt;method&gt;strFmt&lt;/method&gt;(&lt;el&gt;&lt;val type="str"&gt;"%1 out of 10"&lt;/val&gt;&lt;/el&gt;,&lt;el&gt;&lt;var domain="basic" type="int"&gt;i&lt;/var&gt;&lt;/el&gt;&lt;/call&gt;| The **call** element contains **method** and one **el** for each parameter passed |
+|function / method call `method`(`parameter`, `parameter`, ...) |&lt;call&gt;&lt;method domain="..." type="..."&gt;`method`&lt;/method&gt;(&lt;el&gt;`parameter`&lt;/el&gt;, &lt;el&gt;`parameter`&lt;/el&gt;,...) <br><br>**_Example:_**<br>&lt;call&gt;&lt;method&gt;strFmt&lt;/method&gt;(&lt;el&gt;&lt;val type="str"&gt;"%1 out of 10"&lt;/val&gt;&lt;/el&gt;,&lt;el&gt;&lt;var domain="basic" type="int"&gt;i&lt;/var&gt;&lt;/el&gt;&lt;/call&gt;| The **call** element contains **method** and one **el** for each parameter passed |
 |||
 |`statement`|&lt;st&gt;`statement`&lt;/st&gt;**;** <br><br>**_Example:_**<br>&lt;st&gt;&lt;kw&gt;if&lt;/kw&gt;(&lt;el&gt;&lt;var domain="basic" type="int"&gt;num&lt;/var&gt;&lt;op&gt;==&lt;/op&gt;<val|**st** tag wraps any X++ statement.| type="int"&gt;1&lt;/val&gt;&lt;/el&gt;&lt;/el&gt;)&lt;/st&gt;&lt;bl&gt;&lt;st&gt;&lt;kw&gt;break&lt;/kw&gt;;&lt;/st&gt;&lt;/bl&gt;
 |||
