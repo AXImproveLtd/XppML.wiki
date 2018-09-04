@@ -20,7 +20,7 @@
 
 # X++ syntax elements and their corresponding XppML tags.
 
-|X++|XppML|note|
+|X++|XppML|Description|
 |--|--|--|
 |`keyword`| &lt;kw&gt;`keyword`&lt;/kw&gt; <br><br>**_Example:_**<br>&lt;kw&gt;break&lt;/kw&gt; | **kw** tag encloses all keywords|
 |{`...`}|**{** &lt;bl&gt;`...`&lt;/bl&gt;  **}** <br><br>**_Example:_**<br>&lt;bl&gt;&lt;st&gt;&lt;kw&gt;break&lt;/kw&gt;;&lt;/st&gt;&lt;/bl&gt;| **bl** tag encloses statements inside the curly brackets|
