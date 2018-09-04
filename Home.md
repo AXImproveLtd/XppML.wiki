@@ -11,7 +11,7 @@ Making your source code understandable opens it up to:
 
       *e.g: automatically split RunBase classes into three classes adhering to MVC pattern.*
 
-  ## We already have XREF and BP?
+  ### We already have XREF and BP?
   The standard XREF AX tool is useful to locate places where a particular object has been referenced, but it adds nothing toward making the source code machine understandable nor does it allow any particular sub-context of how the code has been used / constructed. The vast majority of BP checks do not extend beyond the particular method being checked.
 
 # How
