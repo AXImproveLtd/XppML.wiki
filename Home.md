@@ -32,5 +32,5 @@ The resulting xml documents are saved into an xml-aware database
 | Query | XPath |
 |--|--|
 |Find if statements without {} | //st[kw="if" and not(bl)] | statements containing keyword 'if' and not containing the block
-|methods returning void and having one parameter |/source/preamble[kw[.="void"] and count(def/el)=1]
-|when supplied, what is 3rd parameter in all error(...) calls? | //call[method[.="error" and @domain="class" and @type="Global"]]/el[3]| 
+|Find methods returning void having only one parameter |/source/preamble[kw[.="void"] and count(def/el)=1]
+|when supplied, what is the 3rd parameter in all error(...) calls? | //call[method[.="error" and @domain="class" and @type="Global"]]/el[3]| 
