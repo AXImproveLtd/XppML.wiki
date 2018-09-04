@@ -1,9 +1,9 @@
 > The choice of tags has been influenced with simplicity and clarity rather than formal correctness.
 
-> Each token of the source method (except comments,whitespace and line breaks) is represented in the XppML document, so text extraction produces X++ source identical to the original.
+> Each token of the source method (except comments, whitespace and line breaks) is represented in the XppML document, so text extraction produces X++ source identical to the original.
 
 
-# The general XppML document layout
+# Basic XppML document layout
 ```xml
 <source>
    <preamble>
