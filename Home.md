@@ -1,18 +1,18 @@
-# XppML - immerse your X++ code in XML and make it machine-understandable.
+# XppML - Immerse your X++ code in XML and make it machine understandable.
 
-XppML is an add-on to Microsoft Dynamics AX2012 R3 which allows you to XMLize the X++ source. 
+XppML is an add-on to Microsoft Dynamics AX2012 R3 which allows you to _XMLize_ your X++ source. 
 # Why
-Making source code understandable opens it to:
+Making your source code understandable opens it up to:
  - machine learning
  - automated code reviews
 
-      *find faulty code patterns beyond standard BP checks*
- - automated code manipulation / rewrite.
+      *finding faulty code patterns beyond any standard BP checks*
+ - automated code manipulation / rewrite(s).
 
-      *automatically split RunBase classes into three classes adhering to MVC pattern.*
+      *e.g: automatically split RunBase classes into three classes adhering to MVC pattern.*
 
-  ## How about XREF and BP?
-  Standard AX tools (XREF)  is useful to locate places where particular object has been referenced, but it does nothing toward making the source code machine-understandable. Vast majority of BP checks do not extend beyond the method in question.
+  ## We already have XREF and BP?
+  The standard XREF AX tool is useful to locate places where a particular object has been referenced, but it adds nothing toward making the source code machine understandable nor does it allow any particular sub-context of how the code has been used / constructed. The vast majority of BP checks do not extend beyond the particular method being checked.
 
 # How
 ## Step 1: From X++ to XppML
