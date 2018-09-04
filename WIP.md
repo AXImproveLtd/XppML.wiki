@@ -20,6 +20,16 @@
 
 # X++ syntax elements and their corresponding XppML tags.
 
+##`keyword`
+*** XppML Tags:** &lt;kw&gt;`keyword`&lt;/kw&gt;
+*** Notes:** **kw** tag encloses all keywords
+*** Example:** &lt;kw&gt;break&lt;/kw&gt;
+
+##{`...`}
+*** XppML Tags:** 
+*** Notes:** 
+*** Example:** 
+
 |X++|tags|note|example|
 |--|--|--|--|
 |`keyword`| &lt;kw&gt;`keyword`&lt;/kw&gt;| **kw** tag encloses all keywords|&lt;kw&gt;break&lt;/kw&gt; 
