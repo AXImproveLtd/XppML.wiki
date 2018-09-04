@@ -24,12 +24,15 @@
 |`keyword`|_Description_|**kw** tag encloses all keywords|
 ||_XppML_|&lt;kw&gt;`keyword`&lt;/kw&gt;|
 ||_Example_|&lt;kw&gt;break&lt;/kw&gt;|
+||||
 |{`...`}|_XppML_|**{** &lt;bl&gt;`...`&lt;/bl&gt;  **}** <br><br>|
 ||_Note_|**bl** tag encloses statements inside the curly brackets|
 ||_Example_|&lt;bl&gt;&lt;st&gt;&lt;kw&gt;break&lt;/kw&gt;;&lt;/st&gt;&lt;/bl&gt;|
+||||
 |`literal`|_XppML_|&lt;val type = "..."&gt;`literal`&lt;/val&gt;|
 ||_Note_|**val** tag is used to mark all types of literals- numbers, strings, dates, null, etc|
 ||_Example_|&lt;val type = "int"&gt;1&lt;/val&gt;|
+||||
 |`variable`|_XppML_|&lt;var domain = "..." type = "..."&gt;`variable`&lt;/var&gt;|
 ||_Note_|**var** tag denotes the reference to the variable|
 ||_Example_|&lt;var domain = "basic" type = "int"&gt;num&lt;/var&gt;|
