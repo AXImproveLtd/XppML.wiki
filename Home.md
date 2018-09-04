@@ -25,7 +25,8 @@ Making your source code understandable opens it up to:
 |4 | } | &lt;/bl&gt;**}**&lt;/source&gt;
 
 ## Step 2: Save in the database
-The resulting xml documents are saved into the xml-aware database
+The resulting xml documents are saved into an xml-aware database
+
 ## Step 3: Use XPath/XQuery get insights into your code
 
 | Query | XPath |
