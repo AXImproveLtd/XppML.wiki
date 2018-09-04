@@ -18,7 +18,7 @@
 ```
 
 
-# List of X++ syntax elements and their corresponding tags.
+# X++ syntax elements and their corresponding XppML tags.
 
 |X++|tags|note|example|
 |--|--|--|--|
