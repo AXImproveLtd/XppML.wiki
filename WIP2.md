@@ -21,8 +21,8 @@
 
 |**X++**|**Section**|**Content**|
 |--|--|--|
-|`keyword`|_XppML_|&lt;kw&gt;`keyword`&lt;/kw&gt;| 
-||_Note_|**kw** tag encloses all keywords|
+|`keyword`|_Description_|**kw** tag encloses all keywords|
+||_XppML_|&lt;kw&gt;`keyword`&lt;/kw&gt;|
 ||_Example_|&lt;kw&gt;break&lt;/kw&gt;|
 ||||
 |{`...`}|_XppML_|**{** &lt;bl&gt;`...`&lt;/bl&gt;  **}** <br><br>|
