@@ -23,8 +23,11 @@
 |X++|XppML|Description|
 |--|--|--|
 |`keyword`| &lt;kw&gt;`keyword`&lt;/kw&gt; <br><br>**_Example:_**<br>&lt;kw&gt;break&lt;/kw&gt; | **kw** tag encloses all keywords|
+|||
 |{`...`}|**{** &lt;bl&gt;`...`&lt;/bl&gt;  **}** <br><br>**_Example:_**<br>&lt;bl&gt;&lt;st&gt;&lt;kw&gt;break&lt;/kw&gt;;&lt;/st&gt;&lt;/bl&gt;| **bl** tag encloses statements inside the curly brackets|
+|||
 |`literal`|&lt;val type="..."&gt;`literal`&lt;/val&gt; <br><br>**_Example:_**<br>&lt;val type = "int"&gt;1&lt;/val&gt;|**val** tag is used to mark all types of literals- numbers, strings, dates, null, etc|
+|||
 |`variable`|&lt;var domain="..." type = "..."&gt;`variable`&lt;/var&gt; <br><br>**_Example:_**<br>&lt;var domain="basic" type = "int"&gt;num&lt;/var&gt;|**var** tag denotes the reference to the variable|
 |`operator`|&lt;op&gt;`operator`&lt;/op&gt; <br><br>**_Example:_**<br>&lt;op&gt;+=&lt;/op&gt; |**op** tag wraps every X++ operator|
 |`variable` = `expression`|&lt;var domain="..." type="..."&gt;`variable`&lt;/var&gt;&lt;assign&gt;&lt;op&gt;`operator`&lt;/op&gt;&lt;el&gt;`expression`&lt;/el&gt;&lt;/assign&gt; <br><br>**_Example:_**<br>&lt;var domain = "basic" type="int"&gt;n&lt;/var&gt;&lt;assign&gt;&lt;op&gt;=&lt;/op&gt;&lt;el&gt;<val type="int"&gt;1&lt;/var&gt;&lt;/el&gt;&lt;/assign&gt;|**assign** tag is put just after the **var** to denote the assignment. It also has **op** for operation and **el** for expression.| "int"&gt;n&lt;/var&gt;&lt;assign&gt;&lt;op&gt;=&lt;/op&gt;&lt;el&gt;<val type="int"&gt;1&lt;/var&gt;&lt;/el&gt;&lt;/assign&gt;|
