@@ -1,14 +1,17 @@
 # Technology
 XppML has been written in pure X++, without .net code or external dll's, and uses separate MSSQL database to store the X++ source converted to XML.
 
-The sequence of actions
-1. Create the database
-2. Assign rights to the newly created database
-3. Import the xpo.
-
 
 # Installation
-## Create the database. 
+
+The sequence of actions
+1. Create the database, table and xml index
+2. Assign rights to the newly created database
+3. Import the xpo.
+4. Configure 
+5. Synchronise the view
+
+## Create the database, table and xml index. 
 ```sql
 CREATE DATABASE [XppML]
  CONTAINMENT = NONE
@@ -38,13 +41,19 @@ GO
 
 ALTER TABLE [XppML].[dbo].[MARKUP]  WITH CHECK ADD CHECK  (([XREFPATHSREF]<>(0)))
 GO
+
+CREATE PRIMARY XML INDEX [SOURCE_IDX] ON [dbo].[MARKUP] ( [SOURCE] )
+WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
+GO
 ```
 
-The script is also contained in `\Classes\XppMLSourceMarkup\createSQLDatabaseAndTable`
+The script is also quoted in `\Classes\XppMLSourceMarkup\createSQLDatabaseAndTable`
 
 
 ## Assign rights to the newly created database
-> replace the '<AOS AD account>' with the AD name of the account AOS is using.  It should be in form **domain**\**user**
+
+AOS will need to access the table in the database. 
+As it is not advised to run AOS with high privileges you will probably need explicitly grant the AOS's AD user appropriate rights. 
 
 ```sql
 USE [XppML]
@@ -56,10 +65,23 @@ GO
 ALTER ROLE [db_datawriter] ADD MEMBER [<AOS AD account>]
 GO
 ```
+> replace the '\<AOS AD account\>' with the AD name of the account AOS is using.  It should be in form **domain**\\**user**
 
 ## Import the xpo file. 
-> The initial DB Sync will reveal problems with `XppMLMarkup` view. This is normal.
 
-## Configure XppML.
+Use the layer and model of your choice. 
+The initial DB Sync will reveal problems with `XppMLMarkup` view. This is expected, next steps address the problem.
 
-Open the Parameters form. It should show that XppML documents are stored in XppML.dbo.MARKUP table and Test run is limited to 10 rows. No changes needed if you followed the script. 
+## Configure
+
+Open the Parameters form. It should show that XppML documents are stored in XppML.dbo.MARKUP table and Test run is limited to 10 rows. 
+
+No changes needed if you have followed the script. 
+
+## Synchronise the view
+
+Open AOT `\Data Dictionary\Views\XppMLMarkup` and do Synchronize action. 
+
+You should be able to run the table browser on the view to verify it has two custom columns: `Path` and `Source` but no data.
+
+> The `Source` is present in the definition but due to AX bug it does not show in AOT. 
