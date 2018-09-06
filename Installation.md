@@ -1,6 +1,7 @@
 # Technology
-XppML has been written in pure X++, without .net code or external dll's, and uses separate MSSQL database to store the X++ source converted to XML.
+XppML has been written in pure X++, without .net code or external dll's.
 
+It uses separate MSSQL database to store the X++ source converted to XML, as Dynamics AX does not support XML columns.
 
 # Installation
 
@@ -12,6 +13,8 @@ The sequence of actions
 5. Synchronise the view
 
 ## Create the database, table and xml index. 
+Below is the script you can use to create the necessary objects.
+
 ```sql
 CREATE DATABASE [XppML]
  CONTAINMENT = NONE
@@ -42,7 +45,7 @@ GO
 ALTER TABLE [XppML].[dbo].[MARKUP]  WITH CHECK ADD CHECK  (([XREFPATHSREF]<>(0)))
 GO
 
-CREATE PRIMARY XML INDEX [SOURCE_IDX] ON [dbo].[MARKUP] ( [SOURCE] )
+CREATE PRIMARY XML INDEX [SOURCE_IDX] ON [XppML].[dbo].[MARKUP] ( [SOURCE] )
 WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)
 GO
 ```
@@ -84,4 +87,4 @@ Open AOT `\Data Dictionary\Views\XppMLMarkup` and do Synchronize action.
 
 You should be able to run the table browser on the view to verify it has two custom columns: `Path` and `Source` but no data.
 
-> The `Source` is present in the definition but due to AX bug it does not show in AOT. 
+> Although the `Source` column is present in the output, due to AX bug it does not show in AOT. 
