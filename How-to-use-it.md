@@ -6,11 +6,10 @@ Use **Process project objects into xml** menu item to process the content of a P
 
 # Reviewing
 
- The main form contains 4 tabs
-
+ 
 ## Review form
 
-![Main form](https://ibb.co/f0w4Xz)
+![Main form](https://preview.ibb.co/fbkjze/Xpp_ML_Main_Form.png)
 
 # Xpath expression
 
