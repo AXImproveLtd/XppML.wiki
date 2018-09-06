@@ -1,7 +1,24 @@
-The main form contains 4 tabs
-# Review
-Grid contains a Review items.
-Collection: free text association, for filtering and management purposes. Not interpreted by software.
+# Generate XppML
+
+Use **Process project objects into xml** menu item to process the content of a Private of Public project.
+
+> All objects contained in the project need to compile without errors. Warnings and BP issues are allowed. Objects which syntax errors will be excluded and reported. 
+
+# Reviewing
+
+ The main form contains 4 tabs
+
+## Review form
+
+![Main form](https://ibb.co/f0w4Xz)
+
+# Xpath expression
+
+Grid contains a Review items and associated methods.
+
+Fields:
+- Collection
+Free text association, for filtering and management purposes. Not interpreted.
 - Name
 Name of the review item
 
@@ -26,7 +43,7 @@ Number or methods linked to Review - (those fulfilling both Select and Filter XP
 
 Number of rows in the Results grid for Review
 
-## Methods grid
+### Methods grid
 
 The grid shows AOT paths of the methods fulfilling both Select and Filter XPath queries
 
@@ -43,6 +60,10 @@ This XPath condition is applied on to of XppML methods retrieved using Select co
 
 ### Results
 When the method fulfills both Select and Filter XPath queries, the Result XPath query is run against XppML document. The resulting nodeset is saved as Result lines and will appear on Results tab
+
+## Tree View allows to see the dependencies by Base.
+
+At times it may be easier to find a review in tree-like structure instead of unraveling chains of dependencies using grid
 
 # Source code
 Tab shows the AOT current source of the method selected in Methods grid
