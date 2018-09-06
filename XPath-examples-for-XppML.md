@@ -1,6 +1,8 @@
 # Examples
 
-The Select expression is executed on the database level, while the Filter is applied locally. The supported XPath language features differ differ substantially between these.
+The Select expression is executed by the database engine, while the Filter is executed on AOS using AX's embedded MSXML library. The supported XPath language features differ substantially between these. 
+
+For example MSSQL supports very limited set of axes. To be able to use location axes like preceding-sibling Filter clause has been added.
 
 |XPath Select|XPath Filter|To find|
 |--|--|--|
@@ -12,4 +14,5 @@ The Select expression is executed on the database level, while the Filter is app
 |`/source/preamble[kw[.="void"] and count(def/el)=1]`|  |Methods which return void and take exactly one parameter|
 |`//call/el[2]/val[.="true" and @type="boolean"]`|  |Every method called with second parameter being literal **true**|
 |`//sql/var[@domain="table" and @type="CustTable"]`|  |Embedded sql statements using CustTable |
-
+|`//st[kw[.="for" or .="while"]]//sql`||**for** and **while** loops containing the embedded sql statements|
+|`//st[kw[.="for" or .="while"]]//call[method[@domain="table"]]`|`//st[kw[.="for" or .="while"]]//call[method[@domain="table"] and preceding-sibling::op[.="::"]]`|All calls to table static methods made inside the **for** and **while** loops|
