@@ -1,8 +1,8 @@
 # Examples
 
-The Select expression is executed by the database engine, while the Filter is executed on AOS using AX's embedded MSXML library. The supported XPath language features differ substantially between these. 
+The Select expression is executed by the database engine, while the Filter expression is executed on AOS using AX's embedded MSXML library. The supported XPath language features differ substantially between these. 
 
-For example MSSQL supports very limited set of axes. To be able to use location axes like preceding-sibling Filter clause has been added.
+For example MSSQL supports very limited set of axes. To be able to use location axes like _preceding-sibling_ the Filter clause has been added.
 
 |XPath Select and Filter|To find|
 |--|--|
