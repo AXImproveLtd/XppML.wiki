@@ -8,9 +8,10 @@ It uses separate MSSQL database to store the X++ source converted to XML, as Dyn
 The sequence of actions
 1. Create the database, table and xml index
 2. Assign rights to the newly created database
-3. Import the xpo.
-4. Configure 
-5. Synchronise the view
+3. Load the labels
+4. Import the xpo.
+5. Configure 
+6. Synchronise the view
 
 ## Create the database, table and xml index. 
 Below is the script you can use to create the necessary objects.
@@ -69,6 +70,10 @@ ALTER ROLE [db_datawriter] ADD MEMBER [<AOS AD account>]
 GO
 ```
 > replace the '\<AOS AD account\>' with the AD name of the account AOS is using.  It should be in form **domain**\\**user**
+
+## Load the labels
+
+Rename file PMLen-us.ald to match you language, and use **AOT/Label files** / **Load from file** to import the labels.
 
 ## Import the xpo file. 
 
