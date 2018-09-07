@@ -1,7 +1,7 @@
 # Technology
 XppML has been written in pure X++, without .net code or external dll's.
 
-It uses separate MSSQL database to store the X++ source converted to XML, as Dynamics AX does not support XML columns.
+It uses a separate MSSQL database to store the X++ source converted to XML, as Dynamics AX does not support XML columns.
 
 # Installation
 
@@ -9,7 +9,7 @@ The sequence of actions
 1. Create the database, table and xml index
 2. Assign rights to the newly created database
 3. Load the labels
-4. Import the xpo.
+4. Import the XPO
 5. Configure 
 6. Synchronise the view
 
@@ -56,7 +56,7 @@ The script is also quoted in `\Classes\XppMLSourceMarkup\createSQLDatabaseAndTab
 
 ## Assign rights to the newly created database
 
-AOS will need to access the table in the database. 
+The AOS will need to access the table in the database. 
 As it is not advised to run AOS with high privileges you will probably need explicitly grant the AOS's AD user appropriate rights. 
 
 ```sql
@@ -69,27 +69,27 @@ GO
 ALTER ROLE [db_datawriter] ADD MEMBER [<AOS AD account>]
 GO
 ```
-> replace the '\<AOS AD account\>' with the AD name of the account AOS is using.  It should be in form **domain**\\**user**
+> Replace the '\<AOS AD account\>' with the AD name of the account AOS is using.  It should be in form **domain**\\**user**
 
 ## Load the labels
 
-Rename file PMLen-us.ald to match you language, and navigate in AOT to `\Label files`. Use **Load from file** to import the labels.
+Rename the file _PMLen-us.ald_ to match your language, and navigate in the AOT to `\Label files`. Use **Load from file** to import the labels.
 
-## Import the xpo file. 
+## Import the XPO 
 
 Use the layer and model of your choice. 
-The initial DB Sync will reveal problems with `XppMLMarkup` view. This is expected, next steps address the problem.
+The initial DB Sync will reveal problems with `XppMLMarkup` view. This is expected, and the next steps address the problem.
 
 ## Configure
 
-Open the Parameters form. It should show that XppML documents are stored in XppML.dbo.MARKUP table and Test run is limited to 10 rows. 
+Open the Parameters form. It should show that XppML documents are stored in XppML.dbo.MARKUP table and that the Test run is limited to 10 rows. 
 
-No changes needed if you have followed the script. 
+> No changes needed if you have followed the script. 
 
 ## Synchronise the view
 
-Open AOT `\Data Dictionary\Views\XppMLMarkup` and do Synchronize action. 
+Open the AOT `\Data Dictionary\Views\XppMLMarkup` and do Synchronize action. 
 
 You should be able to run the table browser on the view to verify it has two custom columns: `Path` and `Source` but no data.
 
-> Although the `Source` column is present in the output, due to AX bug it does not show in AOT. 
+> Although the `Source` column is present in the output, due to an AX bug it does not show in AOT. 
