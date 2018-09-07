@@ -73,7 +73,7 @@ GO
 
 ## Load the labels
 
-Rename file PMLen-us.ald to match you language, and use **AOT/Label files** / **Load from file** to import the labels.
+Rename file PMLen-us.ald to match you language, and navigate in AOT to `\Label files`. Use **Load from file** to import the labels.
 
 ## Import the xpo file. 
 
